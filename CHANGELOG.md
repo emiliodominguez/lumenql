@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.2 - 2026-12-30
+
+### Fixed
+
+- The `solid-js` peer range is `^1.8`: it was `>=1.8`, which allowed Solid 2, whose API the `lumenql/solid` binding does not support.
+
+### Changed
+
+- Development dependencies updated, which clears every known advisory in the toolchain.
+
 ## 2.1.1 - 2026-10-18
 
 ### Fixed
